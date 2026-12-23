@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Card</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #eef3f8;
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin: 16px;
+      padding: 24px;
+      border: 3px solid #1f4e79;
+      border-radius: 12px;
+      background-color: white;
+      color: #1c2733;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(31, 78, 121, 0.3);
+    }
+    .card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    @media (max-width: 500px) {
+      .card { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="student-photo.jpg" alt="Student photograph">
+    <div>
+      <h2>AdityaSahu</h2>
+      <p><b>Course:</b> B.Tech CSE (AIML)</p>
+      <p><b>Semester:</b> 1st</p>
+      <p><b>Roll No:</b>RU-26-00865</p>
+    </div>
+  </div>
+</body>
+</html>

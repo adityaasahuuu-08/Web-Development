@@ -1,0 +1,52 @@
+# Web Development Laboratory Practicals
+
+**Course:** Web Development: HTML, CSS, and JavaScript (RU-100-01-00002-V2)  
+**University:** Rungta International Skills University, Bhilai  
+**Name:** ADITYA SAHU  
+**Roll No:** RU-26-00865
+
+## Practicals
+
+| No. | Unit | Title | File |
+|-----|------|-------|------|
+| 1 | HTML Fundamentals | Personal Profile Webpage | `practical1-profile.html` |
+| 2 | HTML5 | Event Registration Page | `practical2-registration.html` |
+| 3 | CSS | Responsive Student Information Card | `practical3-student-card.html` |
+| 4 | JavaScript | Simple Calculator | `practical4-calculator.html` |
+| 5 | Web Hosting and Deployment | Personal Portfolio Website | `practical5-portfolio/` |
+
+## Project Structure
+
+    web-lab/
+    ├── README.md
+    ├── practical1-profile.html
+    ├── practical2-registration.html
+    ├── practical3-student-card.html
+    ├── student-photo.jpg
+    ├── practical4-calculator.html
+    └── practical5-portfolio/
+        ├── index.html
+        ├── css/style.css
+        └── images/profile.jpg
+
+## Features
+
+- **Practical 1:** Headings, paragraph, ordered list, text formatting and comments
+- **Practical 2:** Form with input types, labels, dropdown, checkbox and validation
+- **Practical 3:** Box Model, Flexbox, hover effect and media query
+- **Practical 4:** JavaScript functions, DOM methods, event listeners and divide-by-zero check
+- **Practical 5:** Portfolio with About Me, Education, Skills and Contact sections
+
+## How to Run
+
+1. Download or clone this repository.
+2. Open the folder in VS Code.
+3. Open any HTML file in a browser, or use the Live Server extension.
+
+## Live Portfolio
+
+https://your-username.github.io/portfolio/
+
+## Technologies Used
+
+HTML5, CSS3, JavaScript, Git and GitHub Pages
